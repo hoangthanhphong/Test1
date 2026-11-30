@@ -1,0 +1,18 @@
+KỆ SÁCH - GÓI CÀI ĐẶT (PWA)
+
+Gói này là ứng dụng web có thể cài lên màn hình chính điện thoại, chạy toàn màn hình và mở được khi không có mạng
+(trừ phông chữ đẹp và đọc PDF lần đầu, cần mạng một lần để tải về, sau đó được lưu lại).
+
+CÁCH 1: CÀI TRỰC TIẾP (cần đưa thư mục này lên một địa chỉ https)
+1. Đưa toàn bộ nội dung thư mục lên một nơi lưu trang web miễn phí, ví dụ GitHub Pages, Netlify hoặc Cloudflare Pages.
+   (Giải nén zip trước, giữ nguyên cấu trúc: index.html, manifest.webmanifest, sw.js, thư mục icons.)
+2. Mở địa chỉ đó bằng Chrome trên Android.
+3. Bấm menu ba chấm, chọn "Cài đặt ứng dụng" (hoặc "Thêm vào màn hình chính"). Ứng dụng "Kệ Sách" sẽ xuất hiện như app thường.
+
+CÁCH 2: ĐỔI THÀNH FILE APK
+Sau khi có địa chỉ https ở Cách 1, vào pwabuilder.com, dán địa chỉ, chọn "Package for stores" > Android để tải file APK về cài.
+(Cần bật "Cài đặt ứng dụng không rõ nguồn" trong cài đặt điện thoại khi cài file APK.)
+
+LƯU Ý
+- Sách và ghi chú lưu trong trình duyệt/ứng dụng trên chính điện thoại. Xóa dữ liệu ứng dụng thì mất sách.
+- Sửa index.html thì đổi VERSION trong sw.js để điện thoại nhận bản mới.

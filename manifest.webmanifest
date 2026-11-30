@@ -1,0 +1,17 @@
+{
+  "name": "Kệ Sách",
+  "short_name": "Kệ Sách",
+  "description": "Đọc EPUB, MOBI, PDF, FB2, DOCX, CBZ và ảnh trên điện thoại.",
+  "lang": "vi",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#101513",
+  "theme_color": "#0d6a62",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
